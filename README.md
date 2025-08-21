@@ -1,0 +1,1 @@
+# This is a typing app in react and firebase for the backend. Let's code.

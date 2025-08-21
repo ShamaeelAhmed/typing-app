@@ -1,0 +1,17 @@
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+*.log
+
+# Env files (do not commit)
+.env
+.env.*
+!.env.example   # keep a template only
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
