@@ -112,31 +112,40 @@ header img {
 
 .typingSection {
     flex: 1;
-    margin: 0px 36px;
-    /* height: 60vh; */
-    padding: 48px 0px;
+    margin: 20px;
+    border: 2px solid red;
 
 }
 
-.typingSection div {
+.typingSection>div {
+    height: 160px;
     overflow: hidden;
-    color: var(--white-50);
     font-size: 40px;
-    line-height: 200%;
-    height: 150px;
-    margin: auto;
+    line-height: 80px;
+    border: 2px solid blue;
 }
-
-
 
 .typingField {
-    border: none;
+    height: 100%;
+    border: 5px solid green;
+    /* overflow: hidden; */
+    white-space: pre-wrap;
+    color: var(--white-25);
+}
+
+.typingField:focus {
     outline: none;
 }
 
-.typingSection letter {
+
+.typingSection .span {
     letter-spacing: 0.5px;
+    border: none !important;
+
+    outline: none;
 }
+
+
 
 /* Style specifically for the results page */
 
