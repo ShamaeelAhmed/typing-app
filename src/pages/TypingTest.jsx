@@ -3,18 +3,20 @@ import { useNavigate } from "react-router-dom";
 import { doc, getDoc } from "firebase/firestore";
 import { db } from "../firebase.config"
 
-function TypingTest() {
+function TypingTest({ pressedLetters, setPressedLetters, highlightedLetter, setHighlightedLetters, setTime }) {
+    const startRef = useRef(null);
+
+
     const navigate = useNavigate()
     const containerRef = useRef(null)
     const [text, setText] = useState("");
 
     const [visibleLetters, setVisibleLetters] = useState([])
-    const [pressedLetters, setPressedLetters] = useState("")
     const [leftLetters, setLeftLetters] = useState("")
     const [loading, setLoading] = useState(true)
     const [wrongIndex, setWrongIndex] = useState(0)
-    const [highlightedLetter, setHighlightedLetters] = useState([])
     const [lineShift, setLineShift] = useState();
+
 
     useEffect(() => {
         const fetchText = async () => {
@@ -48,8 +50,13 @@ function TypingTest() {
     }, [pressedLetters])
 
     useEffect(() => {
+        if (pressedLetters.length === 1) {
+            startRef.current = performance.now();
+        }
         if (pressedLetters.length > 0) {
             if (pressedLetters.length === text.length) {
+                const end = performance.now()
+                setTime(((end - startRef.current) / 1000).toFixed(2))
                 navigate("/results")
                 return
             }

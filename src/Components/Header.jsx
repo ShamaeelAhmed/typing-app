@@ -7,11 +7,11 @@ function Header() {
   return (
     <header>
       <div className="logoContainer">
-        <a onClick={() => navigate('./')}>LOGO</a>
+        <a onClick={() => window.location.href = "./"}>LOGO</a>
       </div>
 
       <div className="replayButtonContainer">
-        <img src={ReplayIcon} alt="replay" onClick={() => navigate('./')} />
+        <img src={ReplayIcon} alt="replay" onClick={() => window.location.href = "./"} />
       </div>
 
       <ul className="menu">
