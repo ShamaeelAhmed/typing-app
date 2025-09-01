@@ -3,9 +3,6 @@
 function Results() {
     return (
         <div class="resultsSectionContainer">
-            <section class="graphContainer">
-                This is where the graph will be displayed at
-            </section>
             <section class="typingResults">
                 <div>
                     <p>Net Speed</p>

@@ -51,14 +51,7 @@ h4 {
     font-size: 32px;
 }
 
-/* For Testing purposes */
 
-/* body>* {
-    border: 2px solid black;
-
-} */
-
-/* Variables */
 
 :root {
     --primary-color: rgb(97, 63, 197);
@@ -113,8 +106,6 @@ header img {
 .typingSection {
     flex: 1;
     margin: 20px;
-    border: 2px solid red;
-
 }
 
 .typingSection>div {
@@ -122,12 +113,10 @@ header img {
     overflow: hidden;
     font-size: 40px;
     line-height: 80px;
-    border: 2px solid blue;
 }
 
 .typingField {
     height: 100%;
-    border: 5px solid green;
     /* overflow: hidden; */
     white-space: pre-wrap;
     color: var(--white-25);
